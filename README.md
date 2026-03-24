@@ -4,7 +4,7 @@ Python developer focused on building practical desktop tools for automation, dat
 
 ---
 
-## 🚀 About Me
+## About Me:
 
 I specialize in creating **real-world, production-ready desktop applications** using Python.
 My projects focus on solving actual business problems such as:
@@ -19,7 +19,7 @@ I prefer building **useful tools over tutorial projects** — everything in my p
 
 ---
 
-## 🧠 Tech Stack
+## Tech Stack:
 
 **Languages & Core:**
 
@@ -63,79 +63,79 @@ I prefer building **useful tools over tutorial projects** — everything in my p
 
 ---
 
-## 📦 Projects
+## Projects:
 
-### 🔟 API Explorer
+### API Explorer
 
 Desktop tool for testing APIs (GET, POST, PUT, DELETE), working with JSON, headers and request history.
 **Focus:** API, HTTP, backend interaction
 
 ---
 
-### 🌍 Velos – Google Maps Lead Scraper
+### Velos – Google Maps Lead Scraper
 
 Automation tool for collecting company data and building lead databases.
 **Focus:** scraping, automation, data pipelines
 
 ---
 
-### 🔐 Pronoty – Secure Notes App
+### Pronoty – Secure Notes App
 
 Encrypted note-taking application with strong authentication and local storage.
 **Focus:** security, encryption, architecture
 
 ---
 
-### 🖼️ PicRead – OCR Tool
+### PicRead – OCR Tool
 
 Extracts text from images using Tesseract OCR.
 **Focus:** integrations, image processing
 
 ---
 
-### 📧 MailPilot – Email Automation
+### MailPilot – Email Automation
 
 Tool for sending personalized email campaigns from CSV data.
 **Focus:** automation, SMTP, workflows
 
 ---
 
-### 🧠 DataFusion – ETL Tool
+### DataFusion – ETL Tool
 
 Merges, cleans and deduplicates data from multiple sources.
 **Focus:** data engineering, pipelines
 
 ---
 
-### 📊 Excel Cleaner
+### Excel Cleaner
 
 Tool for cleaning and normalizing Excel/CSV datasets.
 **Focus:** data processing, validation
 
 ---
 
-### 💾 BAT – Backup Automation Tool
+### BAT – Backup Automation Tool
 
 File backup system with versioning and restore functionality.
 **Focus:** file systems, performance
 
 ---
 
-### 🔐 Golden Vault
+### Golden Vault
 
 Secure folder encryption system with backup and recovery features.
 **Focus:** encryption, security
 
 ---
 
-### 🔑 Louketo – Password Manager
+### Louketo – Password Manager
 
 Encrypted password manager with generator and strength checker.
 **Focus:** secure storage, UX
 
 ---
 
-## 🧩 What I Focus On
+## What I Focus On:
 
 * Building **useful tools, not demos**
 * Solving **real business problems**
@@ -145,7 +145,7 @@ Encrypted password manager with generator and strength checker.
 
 ---
 
-## 📈 Current Direction
+## Current Direction:
 
 I am currently expanding into:
 
@@ -155,20 +155,20 @@ I am currently expanding into:
 
 ---
 
-## 💼 Goal
+## Goal:
 
 Looking to work as a **Python Developer (Automation / Data / Backend)**
 where I can build tools that actually solve problems.
 
 ---
 
-## 📫 Contact
+## Contact:
 
 * GitHub: https://github.com/czuameni
 
 ---
 
-## ⚡ Fun Fact
+## Fun Fact:
 
 Most of my projects started as tools I actually needed —
 then turned into full applications, used by several entities.
